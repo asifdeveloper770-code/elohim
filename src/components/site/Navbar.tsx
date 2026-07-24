@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { useI18n } from "@/lib/i18n";
-import logoAsset from "@/assets/logo.asset.json";
+import logoAsset from "@/assets/logo.jpeg";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 
@@ -33,7 +33,7 @@ export function Navbar() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-8">
         <Link to="/" className="flex items-center gap-3">
-          <img src={logoAsset.url} alt="Elohim Adonai" className="h-12 w-12 rounded-full object-cover" />
+          <img src={logoAsset} alt="Elohim Adonai" className="h-12 w-12 rounded-full object-cover" />
           <div className="hidden sm:block">
             <div className="font-display text-lg leading-none">Elohim Adonai</div>
             <div className="text-[10px] uppercase tracking-widest text-muted-foreground">Baptist Church</div>
